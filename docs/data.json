@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03 08:00 UTC",
+ "generated": "2026-12-04 15:12 UTC",
  "totals": {
-  "roles": 110,
-  "employers": 20,
-  "sources": 7
+  "roles": 93,
+  "employers": 19,
+  "sources": 6
  },
  "categories": [
   {
@@ -15,13 +15,6 @@
       {
        "title": "CRM Executive",
        "url": "https://careers.dazn.com/en/postings/99c7a5df-fbb3-4975-9c7e-c7825fb5aae1",
-       "location": "UK - London",
-       "employer": "DAZN",
-       "salary": ""
-      },
-      {
-       "title": "Marketing Manager – Global Boxing (DAZN)",
-       "url": "https://careers.dazn.com/en/postings/10ef78fd-ff55-4c6d-bde4-69a4a31a35f9",
        "location": "UK - London",
        "employer": "DAZN",
        "salary": ""
@@ -60,6 +53,13 @@
        "location": "UK - Leeds",
        "employer": "DAZN",
        "salary": ""
+      },
+      {
+       "title": "Media Rights Executive",
+       "url": "https://careers.dazn.com/en/postings/712110b7-4765-4e6e-aefa-f5ad25a7a872",
+       "location": "UK - London",
+       "employer": "DAZN",
+       "salary": ""
       }
      ]
     }
@@ -74,13 +74,6 @@
       {
        "title": "Senior Creative Development Executive - Scripted, UK Series",
        "url": "https://www.amazon.jobs/en-gb/jobs/10584970/senior-creative-development-executive-scripted-uk-series",
-       "location": "London",
-       "employer": "Amazon MGM Studios (UK)",
-       "salary": ""
-      },
-      {
-       "title": "Coordinating Producer, Live Production (Sports)",
-       "url": "https://www.amazon.jobs/en-gb/jobs/10595250/coordinating-producer-live-production-sports",
        "location": "London",
        "employer": "Amazon MGM Studios (UK)",
        "salary": ""
@@ -107,6 +100,13 @@
     {
      "name": "ITV",
      "jobs": [
+      {
+       "title": "Business Development Manager",
+       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1689",
+       "location": "Manchester, Greater Manchester, United Kingdom",
+       "employer": "ITV",
+       "salary": ""
+      },
       {
        "title": "Content Editor - News & Border Life",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1727",
@@ -136,23 +136,9 @@
        "salary": ""
       },
       {
-       "title": "Marketing Manager (Viewer Consideration)",
-       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1584",
-       "location": "United Kingdom",
-       "employer": "ITV",
-       "salary": ""
-      },
-      {
        "title": "Head of Publicity: Influencer and Streaming",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1682",
        "location": "London, United Kingdom",
-       "employer": "ITV",
-       "salary": ""
-      },
-      {
-       "title": "Content Marketing Manager (6 Months FTC)",
-       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1352",
-       "location": "United Kingdom",
        "employer": "ITV",
        "salary": ""
       },
@@ -169,29 +155,15 @@
      "name": "Netflix UK",
      "jobs": [
       {
-       "title": "Manager, Publicity - Brand Slate & Live UK",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319082269",
+       "title": "Administrative Assistant, Documentary Film, UK",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319885746",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
       },
       {
-       "title": "AV Producer (Marketing Post-Production) - 12 month FTC",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319810079",
-       "location": "London,United Kingdom",
-       "employer": "Netflix UK",
-       "salary": ""
-      },
-      {
-       "title": "Manager, Marketing Partnerships - UK (FTC)",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319203470",
-       "location": "London,United Kingdom",
-       "employer": "Netflix UK",
-       "salary": ""
-      },
-      {
-       "title": "Senior Manager, Brand Partnerships (Global Partners), EMEA",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319597303",
+       "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
@@ -200,15 +172,7 @@
     },
     {
      "name": "Prime Video (Amazon)",
-     "jobs": [
-      {
-       "title": "Head of Expansion, Prime Video Channels",
-       "url": "https://www.amazon.jobs/en-gb/jobs/10612562/head-of-expansion-prime-video-channels",
-       "location": "London",
-       "employer": "Prime Video (Amazon)",
-       "salary": ""
-      }
-     ]
+     "jobs": []
     }
    ]
   },
@@ -235,11 +199,19 @@
      ]
     },
     {
-     "name": "Getty Images",
-     "jobs": []
+     "name": "NBCUniversal",
+     "jobs": [
+      {
+       "title": "Desk Editor",
+       "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165080182",
+       "location": "Brentford, GB",
+       "employer": "NBCUniversal",
+       "salary": ""
+      }
+     ]
     },
     {
-     "name": "NBCUniversal",
+     "name": "Getty Images",
      "jobs": []
     }
    ]
@@ -289,88 +261,7 @@
     },
     {
      "name": "United Agents",
-     "jobs": [
-      {
-       "title": "Live Comedy Assistant",
-       "url": "https://unitedagents.bamboohr.com/careers/137",
-       "location": "London",
-       "employer": "United Agents",
-       "salary": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "trade_press",
-   "sites": [
-    {
-     "name": "Future plc",
-     "jobs": [
-      {
-       "title": "Video Editor, Truly",
-       "url": "https://apply.workable.com/futureplc/j/76E8163F64",
-       "location": "London",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Product Editor, Creative Bloq",
-       "url": "https://apply.workable.com/futureplc/j/BAB774F494",
-       "location": "Bath",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Sales & Retention Assistant, 8 Month FTC",
-       "url": "https://apply.workable.com/futureplc/j/F3659841D5",
-       "location": "Cardiff",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Sales & Retention Assistant",
-       "url": "https://apply.workable.com/futureplc/j/A7CDE61B8E",
-       "location": "Cardiff",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Brand Director, Tech",
-       "url": "https://apply.workable.com/futureplc/j/F18B80A46A",
-       "location": "London",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Junior User Researcher - Go.Compare",
-       "url": "https://apply.workable.com/futureplc/j/1A6C6A3049",
-       "location": "Cardiff",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Growth Marketing Specialist - Go.Compare",
-       "url": "https://apply.workable.com/futureplc/j/3F5C7C2AA3",
-       "location": "Cardiff",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Marketing Manager, 12 months FTC",
-       "url": "https://apply.workable.com/futureplc/j/A88F2D0E0F",
-       "location": "London",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Be Part of the Story: Join our UK Talent Network",
-       "url": "https://apply.workable.com/futureplc/j/3E5AE8346A",
-       "location": "Bath",
-       "employer": "Future plc",
-       "salary": ""
-      }
-     ]
+     "jobs": []
     }
    ]
   },
@@ -423,27 +314,6 @@
        "salary": ""
       },
       {
-       "title": "Content Analyst Digital",
-       "url": "https://opportunities.creativeaccess.org.uk/job/content-analyst-digital-48688",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Editorial Assistant Philosophy Bloomsbury Academic",
-       "url": "https://opportunities.creativeaccess.org.uk/job/editorial-assistant-philosophy-bloomsbury-academic-48693",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Editor Brands Farshore",
-       "url": "https://opportunities.creativeaccess.org.uk/job/editor-brands-farshore-48730",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
        "title": "Performance Marketing Manager",
        "url": "https://opportunities.creativeaccess.org.uk/job/performance-marketing-manager-48848",
        "location": "",
@@ -453,20 +323,6 @@
       {
        "title": "Publicity Manager",
        "url": "https://opportunities.creativeaccess.org.uk/job/publicity-manager-48849",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Multimedia Editor Training",
-       "url": "https://opportunities.creativeaccess.org.uk/job/multimedia-editor-training-48881",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Multimedia Producer Training",
-       "url": "https://opportunities.creativeaccess.org.uk/job/multimedia-producer-training-48882",
        "location": "",
        "employer": "Creative Access",
        "salary": ""
@@ -519,17 +375,52 @@
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
       {
-       "title": "Marketing Manager, Streaming",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74154,Marketing_Manager_Streaming_Channel_4.html",
+       "title": "Head of Legal and Business Affairs - A5308",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74161,Head_of_Legal_and_Business_Affairs_A5308_Searchlight_Executive.html",
+       "location": "London - Central",
+       "employer": "Searchlight Executive",
+       "salary": ""
+      },
+      {
+       "title": "Junior Events Producer (Awards & Content)",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74162,Junior_Events_Producer_Awards_Content_BAFTA.html",
+       "location": "Soho, London, W1",
+       "employer": "BAFTA",
+       "salary": "£30k+"
+      },
+      {
+       "title": "Channel Manager & Editor – A5316",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
+       "location": "London - West",
+       "employer": "Searchlight Recruitment",
+       "salary": ""
+      },
+      {
+       "title": "AV Producer (Marketing Post-Production)",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74155,AV_Producer_Marketing_Post_Production_Netflix.html",
        "location": "London",
+       "employer": "Netflix",
+       "salary": ""
+      },
+      {
+       "title": "Executive Creative Production Lead",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74140,Executive_Creative_Production_Lead_Channel_4.html",
+       "location": "London, Leads or Manchester",
        "employer": "Channel 4",
        "salary": ""
       },
       {
-       "title": "Technical Producer",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74137,Technical_Producer_BBC.html",
+       "title": "Junior Talent Consultant",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74123,Junior_Talent_Consultant_The_Crewing_Company.html",
+       "location": "Holborn, London",
+       "employer": "The Crewing Company",
+       "salary": "£30k+"
+      },
+      {
+       "title": "Marketing Manager, Streaming",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74154,Marketing_Manager_Streaming_Channel_4.html",
        "location": "London",
-       "employer": "BBC",
+       "employer": "Channel 4",
        "salary": ""
       },
       {
@@ -601,40 +492,54 @@
        "location": "London",
        "employer": "BAFTA",
        "salary": "£100k+"
-      },
-      {
-       "title": "Content Pipeline & Acquisition Executive",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74127,Content_Pipeline_Acquisition_Executive_Sony_Pictures_Entertainment.html",
-       "location": "London / Hybrid",
-       "employer": "Sony Pictures Entertainment",
-       "salary": ""
-      },
-      {
-       "title": "Executive Creative Production Lead",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74140,Executive_Creative_Production_Lead_Channel_4.html",
-       "location": "London, Leads or Manchester",
-       "employer": "Channel 4",
-       "salary": ""
-      },
-      {
-       "title": "Senior Sales Manager, Film & TV - A5292",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/73955,Senior_Sales_Manager_Film_TV_A5292_Searchlight_Executive.html",
-       "location": "London - Central",
-       "employer": "Searchlight Executive",
-       "salary": ""
-      },
-      {
-       "title": "Filmbankmedia - Business Development Manager - FTC",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74045,Filmbankmedia_Business_Development_Manager_FTC_Warner_Bros_Discovery.html",
-       "location": "London / Hybrid",
-       "employer": "Warner Bros Discovery",
-       "salary": ""
       }
      ]
     },
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Desk Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/desk-editor-london-12.26.0250413",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Freelance Creative Video Producer / Editor - Social Media Promotional Video",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/freelance-creative-video-producer--editor--social-media-promotional-video-remote--uk-based-applicants-only-12.26.0250411",
+       "location": "Remote - UK-based applicants only REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Development Team Assistant (Comedy and Fiction)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/development-team-assistant-comedy-and-fiction-london-12.26.0250408",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Industry Programmer (Digital-first content)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/industry-programmer-digital-first-content-london-12.26.0250406",
+       "location": "London HYBRID",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-producer-nottingham-12.26.0250405",
+       "location": "Nottingham",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Social Media Content Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-media-content-producer-nottingham-12.26.0250404",
+       "location": "Nottingham",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Content Production Lead",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/content-production-lead-london-12.26.0250403",
@@ -741,13 +646,6 @@
        "salary": ""
       },
       {
-       "title": "Head of Sound",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-sound-uk-wide-touring-production-12.26.0250377",
-       "location": "UK wide touring production",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
        "title": "Deputy Content Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/deputy-content-editor-london-12.26.0250376",
        "location": "London",
@@ -844,40 +742,12 @@
        "location": "London",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
-      },
-      {
-       "title": "Video Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-producer-london-11.26.0250329",
-       "location": "London HYBRID",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Social Media Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-media-editor-london-11.26.0250327",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Social Content Creator / Sheditor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-content-creator--sheditor-london-11.26.0250326",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
       }
      ]
     },
     {
      "name": "Screen Alliance Wales",
      "jobs": [
-      {
-       "title": "Assistant Producer",
-       "url": "https://www.screenalliancewales.com/vacancies/assistant-producer/",
-       "location": "",
-       "employer": "Screen Alliance Wales",
-       "salary": ""
-      },
       {
        "title": "Ap Self Shooting Pool Bbc Studios Drama Productions",
        "url": "https://www.screenalliancewales.com/vacancies/ap-self-shooting-pool-bbc-studios-drama-productions/",
@@ -1025,6 +895,7 @@
   "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
   "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
   "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
-  "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
+  "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs",
+  "Future plc: HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/futureplc/jobs"
  ]
 }
