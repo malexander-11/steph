@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08 18:55 UTC",
+ "generated": "2026-12-09 21:29 UTC",
  "totals": {
-  "roles": 117,
-  "employers": 22,
+  "roles": 115,
+  "employers": 21,
   "sources": 7
  },
  "categories": [
@@ -48,14 +48,6 @@
        "salary": ""
       }
      ]
-    },
-    {
-     "name": "Disney / Disney+ EMEA",
-     "jobs": []
-    },
-    {
-     "name": "Warner Bros. Discovery",
-     "jobs": []
     }
    ]
   },
@@ -105,6 +97,13 @@
        "title": "Head of People Operations",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1719",
        "location": "Greater Manchester, United Kingdom",
+       "employer": "ITV",
+       "salary": ""
+      },
+      {
+       "title": "Director of Workplace Services & Estates",
+       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1720",
+       "location": "London, United Kingdom",
        "employer": "ITV",
        "salary": ""
       },
@@ -221,6 +220,10 @@
     {
      "name": "Getty Images",
      "jobs": []
+    },
+    {
+     "name": "Sony Pictures Television",
+     "jobs": []
     }
    ]
   },
@@ -269,7 +272,15 @@
     },
     {
      "name": "United Agents",
-     "jobs": []
+     "jobs": [
+      {
+       "title": "Live Comedy Assistant",
+       "url": "https://unitedagents.bamboohr.com/careers/137",
+       "location": "London",
+       "employer": "United Agents",
+       "salary": ""
+      }
+     ]
     }
    ]
   },
@@ -477,6 +488,13 @@
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
       {
+       "title": "UK Digital Sales Manager",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74173,UK_Digital_Sales_Manager_BBC_Studios.html",
+       "location": "London",
+       "employer": "BBC Studios",
+       "salary": ""
+      },
+      {
        "title": "Producer, ACFC",
        "url": "https://www.grapevinejobs.co.uk/mediajobs/74170,Producer_ACFC_Independent_Media.html",
        "location": "London",
@@ -484,10 +502,24 @@
        "salary": ""
       },
       {
+       "title": "Head of Production, EastEnders",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74150,Head_of_Production_EastEnders_BBC_Studios.html",
+       "location": "London",
+       "employer": "BBC Studios",
+       "salary": ""
+      },
+      {
        "title": "Senior Research Analytics Executive",
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74169,Senior_Research_Analytics_Executive_Paramount.html",
        "location": "London",
        "employer": "Paramount",
+       "salary": ""
+      },
+      {
+       "title": "Manager, Bookings & Scheduling - Content Operations",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74148,Manager_Bookings_Scheduling_Content_Operations_Walt_Disney.html",
+       "location": "Hammersmith, London",
+       "employer": "Walt Disney",
        "salary": ""
       },
       {
@@ -561,13 +593,6 @@
        "salary": "£30k+"
       },
       {
-       "title": "Marketing Manager, Streaming",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74154,Marketing_Manager_Streaming_Channel_4.html",
-       "location": "London",
-       "employer": "Channel 4",
-       "salary": ""
-      },
-      {
        "title": "Group Head of AI in Production",
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74066,Group_Head_of_AI_in_Production_Fremantle.html",
        "location": "London",
@@ -580,47 +605,75 @@
        "location": "London",
        "employer": "Bloomberg",
        "salary": ""
-      },
-      {
-       "title": "Head of Production, EastEnders",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74150,Head_of_Production_EastEnders_BBC_Studios.html",
-       "location": "London",
-       "employer": "BBC Studios",
-       "salary": ""
-      },
-      {
-       "title": "Line Producer - Live Social Shopping",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74136,Line_Producer_Live_Social_Shopping_QVC.html",
-       "location": "Chiswick, London",
-       "employer": "QVC",
-       "salary": ""
-      },
-      {
-       "title": "Manager, Bookings & Scheduling - Content Operations",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74148,Manager_Bookings_Scheduling_Content_Operations_Walt_Disney.html",
-       "location": "Hammersmith, London",
-       "employer": "Walt Disney",
-       "salary": ""
-      },
-      {
-       "title": "Head of Commercial Strategy – Music – O5312",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74134,Head_of_Commercial_Strategy_Music_O5312_Searchlight_Executive.html",
-       "location": "London - Central",
-       "employer": "Searchlight Executive",
-       "salary": ""
-      },
-      {
-       "title": "Market Planning & Ops Manager (EMEA - Sales Operations)",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74098,Market_Planning_Ops_Manager_EMEA_Sales_Operations_Netflix.html",
-       "location": "London",
-       "employer": "Netflix",
-       "salary": ""
       }
      ]
     },
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Politics Producer (video and audio podcasts)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/politics-producer-video-and-audio-podcasts-london-12.26.0250479",
+       "location": "London HYBRID",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Videographer / Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/videographer--editor-london-12.26.0250478",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Researcher / Production Assistant",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/researcher--production-assistant-merthyr-mawr-near-bridgend-12.26.0250477",
+       "location": "Merthyr Mawr, near Bridgend",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Senior Social & Engagement Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-social-engagement-editor-london-12.26.0250475",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-producer-london-12.26.0250473",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "AV Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/av-producer-biggin-hill-12.26.0250472",
+       "location": "Biggin Hill",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Offline Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/offline-editor-london-12.26.0250467",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Junior Offline Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-offline-editor-london-12.26.0250466",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Social Media Manager & Content Creator (Shooter/Editor)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-media-manager-content-creator-shooter-editor-london-and-surrounding-counties-hybrid-12.26.0250465",
+       "location": "London and surrounding counties, hybrid",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Talent Agent & Voice Over Agent",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/talent-agent-voice-over-agent-london-12.26.0250463",
@@ -687,13 +740,6 @@
       {
        "title": "Picture Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/picture-editor-london-12.26.0250449",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Video Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-producer-london-12.26.0250448",
        "location": "London",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
@@ -865,69 +911,6 @@
        "location": "London",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
-      },
-      {
-       "title": "Content Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/content-producer-london-12.26.0250402",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Junior Growth Video Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-growth-video-editor-london-12.26.0250397",
-       "location": "London HYBRID",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Animation Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/animation-producer-london-12.26.0250396",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Creative Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-london-12.26.0250395",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Podcast Content Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/podcast-content-producer-london-12.26.0250389",
-       "location": "London HYBRID",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Executive Creative Production Lead",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/executive-creative-production-lead-leeds-london-manchester-12.26.0250388",
-       "location": "Leeds/London/Manchester",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Shooting Producer / Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/shooting-producer--editor-leeds-12.26.0250386",
-       "location": "Leeds",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "AV Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/av-producer-london-12.26.0250385",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Head of Production",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-production-london-12.26.0250383",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
       }
      ]
     },
@@ -1078,7 +1061,8 @@
  ],
  "errors": [
   "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
-  "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
-  "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
+  "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
+  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
+  "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs"
  ]
 }
