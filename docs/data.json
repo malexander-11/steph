@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10 23:17 UTC",
+ "generated": "2026-12-11 23:49 UTC",
  "totals": {
-  "roles": 112,
-  "employers": 20,
+  "roles": 113,
+  "employers": 22,
   "sources": 7
  },
  "categories": [
@@ -77,6 +77,10 @@
        "salary": ""
       }
      ]
+    },
+    {
+     "name": "Banijay UK (Endemol Shine)",
+     "jobs": []
     }
    ]
   },
@@ -155,6 +159,13 @@
      "name": "Netflix UK",
      "jobs": [
       {
+       "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
        "title": "Associate F&S, Content EMEA",
        "url": "https://explore.jobs.netflix.net/careers/job/790319918842",
        "location": "London,United Kingdom",
@@ -162,8 +173,8 @@
        "salary": ""
       },
       {
-       "title": "Social Creative Manager, Brand Creative Studio, EMEA",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+       "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
@@ -172,7 +183,15 @@
     },
     {
      "name": "Prime Video (Amazon)",
-     "jobs": []
+     "jobs": [
+      {
+       "title": "Senior International TV Distribution Manager, Amazon MGM Studios Distribution",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10623031/senior-international-tv-distribution-manager-amazon-mgm-studios-distribution",
+       "location": "London",
+       "employer": "Prime Video (Amazon)",
+       "salary": ""
+      }
+     ]
     }
    ]
   },
@@ -219,6 +238,10 @@
     },
     {
      "name": "Getty Images",
+     "jobs": []
+    },
+    {
+     "name": "Sony Pictures Television",
      "jobs": []
     }
    ]
@@ -491,11 +514,46 @@
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
       {
+       "title": "Senior Editorial Lawyer",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74176,Senior_Editorial_Lawyer_The_Times_The_Sunday_Times.html",
+       "location": "London",
+       "employer": "The Times The Sunday Times",
+       "salary": ""
+      },
+      {
+       "title": "Head of Legal and Business Affairs - A5308",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74161,Head_of_Legal_and_Business_Affairs_A5308_Searchlight_Executive.html",
+       "location": "London - Central",
+       "employer": "Searchlight Executive",
+       "salary": ""
+      },
+      {
+       "title": "Channel Manager & Editor – A5316",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
+       "location": "London - West",
+       "employer": "Searchlight Recruitment",
+       "salary": ""
+      },
+      {
+       "title": "AV Producer (Marketing Post-Production)",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74155,AV_Producer_Marketing_Post_Production_Netflix.html",
+       "location": "London",
+       "employer": "Netflix",
+       "salary": ""
+      },
+      {
        "title": "Deputy Content Editor",
        "url": "https://www.grapevinejobs.co.uk/mediajobs/74175,Deputy_Content_Editor_GB_News.html",
        "location": "London",
        "employer": "GB News",
        "salary": ""
+      },
+      {
+       "title": "Junior Talent Consultant",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74123,Junior_Talent_Consultant_The_Crewing_Company.html",
+       "location": "Holborn, London",
+       "employer": "The Crewing Company",
+       "salary": "£30k+"
       },
       {
        "title": "Content Marketing Coordinator",
@@ -573,40 +631,54 @@
        "location": "London / Hybrid",
        "employer": "Sony Pictures Entertainment",
        "salary": ""
-      },
-      {
-       "title": "Head of Legal and Business Affairs - A5308",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74161,Head_of_Legal_and_Business_Affairs_A5308_Searchlight_Executive.html",
-       "location": "London - Central",
-       "employer": "Searchlight Executive",
-       "salary": ""
-      },
-      {
-       "title": "Channel Manager & Editor – A5316",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
-       "location": "London - West",
-       "employer": "Searchlight Recruitment",
-       "salary": ""
-      },
-      {
-       "title": "AV Producer (Marketing Post-Production)",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74155,AV_Producer_Marketing_Post_Production_Netflix.html",
-       "location": "London",
-       "employer": "Netflix",
-       "salary": ""
-      },
-      {
-       "title": "Junior Talent Consultant",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74123,Junior_Talent_Consultant_The_Crewing_Company.html",
-       "location": "Holborn, London",
-       "employer": "The Crewing Company",
-       "salary": "£30k+"
       }
      ]
     },
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Video News Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-news-producer-london-12.26.0250515",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-producer-cambridge-12.26.0250514",
+       "location": "Cambridge HYBRID",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Assistant Producer, News",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/assistant-producer-news-london-12.26.0250511",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Social Content Creator / Sheditor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-content-creator--sheditor-london-12.26.0250508",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Creative Content Specialist",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-content-specialist-london-12.26.0250507",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video Editors",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-editors-london-12.26.0250505",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Digital Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/digital-editor-bruton-somerset-12.26.0250498",
@@ -790,13 +862,6 @@
        "salary": ""
       },
       {
-       "title": "Video Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-producer-london-12.26.0250448",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
        "title": "Senior Content Creator",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-content-creator-london-12.26.0250447",
        "location": "London",
@@ -828,55 +893,6 @@
        "title": "Executive Assistant / Studio Manager",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/executive-assistant--studio-manager-studio-near-kings-cross-london-12.26.0250438",
        "location": "Studio near Kings Cross, London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Social Media Executive",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-media-executive-bristol-12.26.0250434",
-       "location": "Bristol",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Content Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/content-editor-carlisle-12.26.0250433",
-       "location": "Carlisle",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Senior Creative Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-creative-producer-clerkenwell-12.26.0250431",
-       "location": "Clerkenwell HYBRID",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Head of People Operations",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-people-operations-manchester-12.26.0250430",
-       "location": "Manchester",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Casting Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/casting-producer-bristol-12.26.0250429",
-       "location": "Bristol",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Junior Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-producer-london-12.26.0250428",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Talent & Post Production Coordinator",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/talent-post-production-coordinator-london-12.26.0250422",
-       "location": "London HYBRID",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
       }
@@ -1037,8 +1053,6 @@
  "errors": [
   "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
   "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
-  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
-  "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
-  "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
+  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"
  ]
 }
