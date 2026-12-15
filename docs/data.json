@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11 23:49 UTC",
+ "generated": "2026-12-15 02:25 UTC",
  "totals": {
-  "roles": 113,
-  "employers": 22,
+  "roles": 104,
+  "employers": 19,
   "sources": 7
  },
  "categories": [
@@ -77,10 +77,6 @@
        "salary": ""
       }
      ]
-    },
-    {
-     "name": "Banijay UK (Endemol Shine)",
-     "jobs": []
     }
    ]
   },
@@ -90,6 +86,13 @@
     {
      "name": "ITV",
      "jobs": [
+      {
+       "title": "Junior Creative",
+       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1694",
+       "location": "London, United Kingdom",
+       "employer": "ITV",
+       "salary": ""
+      },
       {
        "title": "Senior Legal Adviser - Brand Enforcement",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1709",
@@ -112,13 +115,6 @@
        "salary": ""
       },
       {
-       "title": "Business Development Manager",
-       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1689",
-       "location": "Manchester, Greater Manchester, United Kingdom",
-       "employer": "ITV",
-       "salary": ""
-      },
-      {
        "title": "Content Editor - News & Border Life",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1727",
        "location": "Carlisle, Cumbria, United Kingdom",
@@ -129,13 +125,6 @@
        "title": "Partnerships Sales Manager",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1627",
        "location": "United Kingdom",
-       "employer": "ITV",
-       "salary": ""
-      },
-      {
-       "title": "Business Development Executive",
-       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1634",
-       "location": "Fareham, Hampshire, United Kingdom",
        "employer": "ITV",
        "salary": ""
       },
@@ -161,13 +150,6 @@
       {
        "title": "Social Creative Manager, Brand Creative Studio, EMEA",
        "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
-       "location": "London,United Kingdom",
-       "employer": "Netflix UK",
-       "salary": ""
-      },
-      {
-       "title": "Associate F&S, Content EMEA",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319918842",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
@@ -226,23 +208,8 @@
        "location": "London, GB",
        "employer": "NBCUniversal",
        "salary": ""
-      },
-      {
-       "title": "Desk Editor",
-       "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165080182",
-       "location": "Brentford, GB",
-       "employer": "NBCUniversal",
-       "salary": ""
       }
      ]
-    },
-    {
-     "name": "Getty Images",
-     "jobs": []
-    },
-    {
-     "name": "Sony Pictures Television",
-     "jobs": []
     }
    ]
   },
@@ -394,13 +361,6 @@
        "salary": ""
       },
       {
-       "title": "Marketing Manager, 12 months FTC",
-       "url": "https://apply.workable.com/futureplc/j/A88F2D0E0F",
-       "location": "London",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
        "title": "Be Part of the Story: Join our UK Talent Network",
        "url": "https://apply.workable.com/futureplc/j/3E5AE8346A",
        "location": "Bath",
@@ -418,20 +378,6 @@
      "name": "Creative Access",
      "jobs": [
       {
-       "title": "Discover Creative Careers And Turn Film Festival Industry Mixer 13Th January",
-       "url": "https://opportunities.creativeaccess.org.uk/job/discover-creative-careers-and-turn-film-festival-industry-mixer-13th-january-47960",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Trainee Account Executive",
-       "url": "https://opportunities.creativeaccess.org.uk/job/trainee-account-executive-48576",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
        "title": "Strategic Creative",
        "url": "https://opportunities.creativeaccess.org.uk/job/strategic-creative-48642",
        "location": "",
@@ -441,34 +387,6 @@
       {
        "title": "Talent People Advisor",
        "url": "https://opportunities.creativeaccess.org.uk/job/talent-people-advisor-48883",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Tender Opportunity Creative Industry Case Study Films",
-       "url": "https://opportunities.creativeaccess.org.uk/job/tender-opportunity-creative-industry-case-study-films-48941",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Membership Events Executive",
-       "url": "https://opportunities.creativeaccess.org.uk/job/membership-events-executive-49050",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Commissioning Editor",
-       "url": "https://opportunities.creativeaccess.org.uk/job/commissioning-editor-49065",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
-       "title": "Editorial Assistant",
-       "url": "https://opportunities.creativeaccess.org.uk/job/editorial-assistant-49126",
        "location": "",
        "employer": "Creative Access",
        "salary": ""
@@ -514,10 +432,38 @@
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
       {
+       "title": "Theatrical Sales Director - C5317",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74181,Theatrical_Sales_Director_C5317_Searchlight_Executive.html",
+       "location": "London - Central",
+       "employer": "Searchlight Executive",
+       "salary": ""
+      },
+      {
+       "title": "Head of Marketing",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74179,Head_of_Marketing_BBC_Studios.html",
+       "location": "London",
+       "employer": "BBC Studios",
+       "salary": ""
+      },
+      {
+       "title": "Content Pipeline & Acquisition Executive",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74127,Content_Pipeline_Acquisition_Executive_Sony_Pictures_Entertainment.html",
+       "location": "London / Hybrid",
+       "employer": "Sony Pictures Entertainment",
+       "salary": ""
+      },
+      {
        "title": "Senior Editorial Lawyer",
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74176,Senior_Editorial_Lawyer_The_Times_The_Sunday_Times.html",
        "location": "London",
        "employer": "The Times The Sunday Times",
+       "salary": ""
+      },
+      {
+       "title": "Head of Commercial Strategy – Music – O5312",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74134,Head_of_Commercial_Strategy_Music_O5312_Searchlight_Executive.html",
+       "location": "London - Central",
+       "employer": "Searchlight Executive",
        "salary": ""
       },
       {
@@ -563,13 +509,6 @@
        "salary": ""
       },
       {
-       "title": "UK Digital Sales Manager",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74173,UK_Digital_Sales_Manager_BBC_Studios.html",
-       "location": "London",
-       "employer": "BBC Studios",
-       "salary": ""
-      },
-      {
        "title": "Producer, ACFC",
        "url": "https://www.grapevinejobs.co.uk/mediajobs/74170,Producer_ACFC_Independent_Media.html",
        "location": "London",
@@ -605,31 +544,10 @@
        "salary": ""
       },
       {
-       "title": "Senior Distribution Manager",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74165,Senior_Distribution_Manager_BBC.html",
-       "location": "London",
-       "employer": "BBC",
-       "salary": ""
-      },
-      {
-       "title": "Talent and Post Production Coordinator",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74164,Talent_and_Post_Production_Coordinator_Whisper.html",
-       "location": "Kew, London",
-       "employer": "Whisper",
-       "salary": ""
-      },
-      {
        "title": "Head of Data and Insight",
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74163,Head_of_Data_and_Insight_News_Broadcasting.html",
        "location": "London",
        "employer": "News Broadcasting",
-       "salary": ""
-      },
-      {
-       "title": "Content Pipeline & Acquisition Executive",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74127,Content_Pipeline_Acquisition_Executive_Sony_Pictures_Entertainment.html",
-       "location": "London / Hybrid",
-       "employer": "Sony Pictures Entertainment",
        "salary": ""
       }
      ]
@@ -637,6 +555,55 @@
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Creative Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-editor-brighton-12.26.0250532",
+       "location": "Brighton",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/producer-hatfield-12.26.0250531",
+       "location": "Hatfield",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Assistant Producer (Archive)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/assistant-producer-archive-london-12.26.0250526",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Assistant Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/assistant-producer-london-12.26.0250525",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Media Researcher",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/media-researcher-london-12.26.0250524",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Specialist Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/specialist-producer-london-12.26.0250519",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Junior Creative",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-creative-london-12.26.0250517",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Video News Producer",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/video-news-producer-london-12.26.0250515",
@@ -853,48 +820,6 @@
        "location": "Manchester",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
-      },
-      {
-       "title": "Picture Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/picture-editor-london-12.26.0250449",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Senior Content Creator",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-content-creator-london-12.26.0250447",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Video Podcast Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-podcast-producer-london-12.26.0250444",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Editor & Videographer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/editor-videographer-london-12.26.0250443",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Executive Assistant",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/executive-assistant-bedford-12.26.0250439",
-       "location": "Bedford",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Executive Assistant / Studio Manager",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/executive-assistant--studio-manager-studio-near-kings-cross-london-12.26.0250438",
-       "location": "Studio near Kings Cross, London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
       }
      ]
     },
@@ -1053,6 +978,9 @@
  "errors": [
   "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
   "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
-  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs"
+  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
+  "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
+  "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs",
+  "Getty Images: HTTPError: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/gettyimages?mode=json"
  ]
 }
