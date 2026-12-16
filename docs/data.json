@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16 02:32 UTC",
+ "generated": "2026-12-16 17:28 UTC",
  "totals": {
-  "roles": 102,
+  "roles": 98,
   "employers": 20,
   "sources": 7
  },
@@ -22,13 +22,6 @@
       {
        "title": "Senior Marketing Manager",
        "url": "https://careers.dazn.com/en/postings/db84f2ce-7b36-482d-b72a-361e45009369",
-       "location": "UK - London",
-       "employer": "DAZN",
-       "salary": ""
-      },
-      {
-       "title": "Head of On-Screen Talent (12 Month Maternity Cover)",
-       "url": "https://careers.dazn.com/en/postings/07bef2b1-d128-402d-bb7e-899da2d16155",
        "location": "UK - London",
        "employer": "DAZN",
        "salary": ""
@@ -86,6 +79,13 @@
     {
      "name": "ITV",
      "jobs": [
+      {
+       "title": "Sales & Licensing Administrator - EMEA",
+       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1763",
+       "location": "London, United Kingdom",
+       "employer": "ITV",
+       "salary": ""
+      },
       {
        "title": "Junior Creative",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1694",
@@ -430,6 +430,13 @@
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
       {
+       "title": "Producer, ACFC",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74170,Producer_ACFC_Independent_Media.html",
+       "location": "London",
+       "employer": "Independent Media",
+       "salary": ""
+      },
+      {
        "title": "Head of HR",
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74185,Head_of_HR_Hawk_Eye_Innovations.html",
        "location": "Basingstoke/London",
@@ -437,15 +444,15 @@
        "salary": ""
       },
       {
-       "title": "Theatrical Sales Director - C5317",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74181,Theatrical_Sales_Director_C5317_Searchlight_Executive.html",
-       "location": "London - Central",
-       "employer": "Searchlight Executive",
+       "title": "Senior Research Analytics Executive",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74169,Senior_Research_Analytics_Executive_Paramount.html",
+       "location": "London",
+       "employer": "Paramount",
        "salary": ""
       },
       {
-       "title": "Head of Commercial Strategy – Music – O5312",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74134,Head_of_Commercial_Strategy_Music_O5312_Searchlight_Executive.html",
+       "title": "Theatrical Sales Director - C5317",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74181,Theatrical_Sales_Director_C5317_Searchlight_Executive.html",
        "location": "London - Central",
        "employer": "Searchlight Executive",
        "salary": ""
@@ -526,40 +533,26 @@
        "location": "London",
        "employer": "Walt Disney",
        "salary": ""
-      },
-      {
-       "title": "Producer, ACFC",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74170,Producer_ACFC_Independent_Media.html",
-       "location": "London",
-       "employer": "Independent Media",
-       "salary": ""
-      },
-      {
-       "title": "Head of Production, EastEnders",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74150,Head_of_Production_EastEnders_BBC_Studios.html",
-       "location": "London",
-       "employer": "BBC Studios",
-       "salary": ""
-      },
-      {
-       "title": "Senior Research Analytics Executive",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74169,Senior_Research_Analytics_Executive_Paramount.html",
-       "location": "London",
-       "employer": "Paramount",
-       "salary": ""
-      },
-      {
-       "title": "Manager, Bookings & Scheduling - Content Operations",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74148,Manager_Bookings_Scheduling_Content_Operations_Walt_Disney.html",
-       "location": "Hammersmith, London",
-       "employer": "Walt Disney",
-       "salary": ""
       }
      ]
     },
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Senior Creative Team",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-creative-team-london-12.26.0250549",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Senior Video Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-video-editor-london-12.26.0250548",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Head of Wardrobe",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-wardrobe-london-12.26.0250546",
@@ -787,27 +780,6 @@
       {
        "title": "Offline Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/offline-editor-london-12.26.0250467",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Junior Offline Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-offline-editor-london-12.26.0250466",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Social Media Manager & Content Creator (Shooter/Editor)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-media-manager-content-creator-shooter-editor-london-and-surrounding-counties-hybrid-12.26.0250465",
-       "location": "London and surrounding counties, hybrid",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Talent Agent & Voice Over Agent",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/talent-agent-voice-over-agent-london-12.26.0250463",
        "location": "London",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
