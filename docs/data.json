@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16 17:28 UTC",
+ "generated": "2026-12-17 13:37 UTC",
  "totals": {
-  "roles": 98,
+  "roles": 108,
   "employers": 20,
   "sources": 7
  },
@@ -51,8 +51,57 @@
      "name": "Amazon MGM Studios (UK)",
      "jobs": [
       {
-       "title": "Senior Creative Development Executive - Scripted, UK Series",
-       "url": "https://www.amazon.jobs/en-gb/jobs/10584970/senior-creative-development-executive-scripted-uk-series",
+       "title": "Senior Account Executive, Twitch PanEMEA, Amazon Ads",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10631772/senior-account-executive-twitch-panemea-amazon-ads",
+       "location": "London",
+       "employer": "Amazon MGM Studios (UK)",
+       "salary": ""
+      },
+      {
+       "title": "Senior Account Executive, Education, Amazon Business Europe Public Sector, Education, Amazon Business Europe - Public Sector",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10623131/senior-account-executive-education-amazon-business-europe-public-sector-education-amazon-business-europe-public-sector",
+       "location": "London",
+       "employer": "Amazon MGM Studios (UK)",
+       "salary": ""
+      },
+      {
+       "title": "Senior Site Acquisitions Manager, Data Centre Supply Solutions (DCSS)",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10612801/senior-site-acquisitions-manager-data-centre-supply-solutions-dcss",
+       "location": "London",
+       "employer": "Amazon MGM Studios (UK)",
+       "salary": ""
+      },
+      {
+       "title": "Sales Development Representative (SDR), Amazon Shipping (SWA)",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10468568/sales-development-representative-sdr-amazon-shipping-swa",
+       "location": "London",
+       "employer": "Amazon MGM Studios (UK)",
+       "salary": ""
+      },
+      {
+       "title": "Policy Communications Lead, UK Stores & Corporate Communications",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10480216/policy-communications-lead-uk-stores-corporate-communications",
+       "location": "London",
+       "employer": "Amazon MGM Studios (UK)",
+       "salary": ""
+      },
+      {
+       "title": "Principal Tech Business Development, Amazon Retail Ad Service",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10589892/principal-tech-business-development-amazon-retail-ad-service",
+       "location": "London",
+       "employer": "Amazon MGM Studios (UK)",
+       "salary": ""
+      },
+      {
+       "title": "Principal AI Sales Specialist - UK Central Government & Transport, UK Public Sector",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10460706/principal-ai-sales-specialist-uk-central-government-transport-uk-public-sector",
+       "location": "London",
+       "employer": "Amazon MGM Studios (UK)",
+       "salary": ""
+      },
+      {
+       "title": "Principal, Ads Strategy and Partnerships, EMEA , Amazon Ads Strategy and Partnerships",
+       "url": "https://www.amazon.jobs/en-gb/jobs/10459895/principal-ads-strategy-and-partnerships-emea-amazon-ads-strategy-and-partnerships",
        "location": "London",
        "employer": "Amazon MGM Studios (UK)",
        "salary": ""
@@ -80,6 +129,13 @@
      "name": "ITV",
      "jobs": [
       {
+       "title": "Content Editor",
+       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1762",
+       "location": "Cardiff, South Glamorgan, United Kingdom",
+       "employer": "ITV",
+       "salary": ""
+      },
+      {
        "title": "Sales & Licensing Administrator - EMEA",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1763",
        "location": "London, United Kingdom",
@@ -101,23 +157,9 @@
        "salary": ""
       },
       {
-       "title": "Content Editor - News & Border Life",
-       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1727",
-       "location": "Carlisle, Cumbria, United Kingdom",
-       "employer": "ITV",
-       "salary": ""
-      },
-      {
        "title": "Content Services Media Operator",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1667",
        "location": "Leeds, West Yorkshire, United Kingdom",
-       "employer": "ITV",
-       "salary": ""
-      },
-      {
-       "title": "Head of Publicity: Influencer and Streaming",
-       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1682",
-       "location": "London, United Kingdom",
        "employer": "ITV",
        "salary": ""
       }
@@ -362,13 +404,6 @@
      "name": "Creative Access",
      "jobs": [
       {
-       "title": "Strategic Creative",
-       "url": "https://opportunities.creativeaccess.org.uk/job/strategic-creative-48642",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
-      {
        "title": "Talent People Advisor",
        "url": "https://opportunities.creativeaccess.org.uk/job/talent-people-advisor-48883",
        "location": "",
@@ -429,6 +464,27 @@
     {
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
+      {
+       "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74189,Social_Creative_Manager_Brand_Creative_Studio_EMEA_Netflix.html",
+       "location": "London",
+       "employer": "Netflix",
+       "salary": ""
+      },
+      {
+       "title": "Digital Producer",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74187,Digital_Producer_Little_Dot_Studios.html",
+       "location": "London / Hybrid",
+       "employer": "Little Dot Studios",
+       "salary": ""
+      },
+      {
+       "title": "Head of Production, EastEnders",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74150,Head_of_Production_EastEnders_BBC_Studios.html",
+       "location": "London",
+       "employer": "BBC Studios",
+       "salary": ""
+      },
       {
        "title": "Producer, ACFC",
        "url": "https://www.grapevinejobs.co.uk/mediajobs/74170,Producer_ACFC_Independent_Media.html",
@@ -540,6 +596,55 @@
      "name": "ProductionBase (film & TV)",
      "jobs": [
       {
+       "title": "Podcast Video Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/podcast-video-producer-london-12.26.0250561",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "D2C Video Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/d2c-video-editor-remote-12.26.0250560",
+       "location": "Remote",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "D2C Video Editor (Europe)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/d2c-video-editor-europe-remote-12.26.0250559",
+       "location": "Remote REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Senior Content Producer / Director (On Shoot)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-content-producer--director-on-shoot-london-12.26.0250558",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "DTC Lead Video Editor (Europe)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/dtc-lead-video-editor-europe-remote-12.26.0250555",
+       "location": "Remote REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Content Coordinator (Video Ads)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/content-coordinator-video-ads-remote-12.26.0250554",
+       "location": "Remote",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video & Social Content Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-social-content-producer-harrogate-12.26.0250551",
+       "location": "Harrogate",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
        "title": "Senior Creative Team",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-creative-team-london-12.26.0250549",
        "location": "London",
@@ -571,13 +676,6 @@
        "title": "Assistant Producer",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/assistant-producer-london-12.26.0250539",
        "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Senior Technician - Stage & Flys (Deputy Head of Stage)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-technician--stage-flys-deputy-head-of-stage-liverpool-12.26.0250538",
-       "location": "Liverpool",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
       },
@@ -752,34 +850,6 @@
       {
        "title": "Videographer / Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/videographer--editor-london-12.26.0250478",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Researcher / Production Assistant",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/researcher--production-assistant-merthyr-mawr-near-bridgend-12.26.0250477",
-       "location": "Merthyr Mawr, near Bridgend",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Senior Social & Engagement Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-social-engagement-editor-london-12.26.0250475",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "AV Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/av-producer-biggin-hill-12.26.0250472",
-       "location": "Biggin Hill",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Offline Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/offline-editor-london-12.26.0250467",
        "location": "London",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
