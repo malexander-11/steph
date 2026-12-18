@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 13:37 UTC",
+ "generated": "2026-12-18 13:10 UTC",
  "totals": {
-  "roles": 108,
+  "roles": 113,
   "employers": 20,
   "sources": 7
  },
@@ -20,13 +20,6 @@
        "salary": ""
       },
       {
-       "title": "Senior Marketing Manager",
-       "url": "https://careers.dazn.com/en/postings/db84f2ce-7b36-482d-b72a-361e45009369",
-       "location": "UK - London",
-       "employer": "DAZN",
-       "salary": ""
-      },
-      {
        "title": "Head of Live Operations",
        "url": "https://careers.dazn.com/en/postings/93294de8-7826-430e-99a2-e9c1e239c5d1",
        "location": "UK - Leeds",
@@ -36,6 +29,20 @@
       {
        "title": "Media Rights Executive",
        "url": "https://careers.dazn.com/en/postings/712110b7-4765-4e6e-aefa-f5ad25a7a872",
+       "location": "UK - London",
+       "employer": "DAZN",
+       "salary": ""
+      },
+      {
+       "title": "Senior Marketing Manager Football",
+       "url": "https://careers.dazn.com/en/postings/e78b9b90-4ff5-4a72-adc2-2ea29dc1623c",
+       "location": "UK - London",
+       "employer": "DAZN",
+       "salary": ""
+      },
+      {
+       "title": "Brand Manager",
+       "url": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2",
        "location": "UK - London",
        "employer": "DAZN",
        "salary": ""
@@ -181,6 +188,20 @@
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
+      },
+      {
+       "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
+       "title": "Ads Product Marketing Manager (EMEA)",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
       }
      ]
     },
@@ -310,6 +331,20 @@
      "name": "Future plc",
      "jobs": [
       {
+       "title": "Senior Marketing Manager - Events, 12 Month FTC",
+       "url": "https://apply.workable.com/futureplc/j/488FCF1976",
+       "location": "London",
+       "employer": "Future plc",
+       "salary": ""
+      },
+      {
+       "title": "Deputy eCommerce Trade Marketing Manager",
+       "url": "https://apply.workable.com/futureplc/j/F2DCF7C443",
+       "location": "London",
+       "employer": "Future plc",
+       "salary": ""
+      },
+      {
        "title": "Retention Marketing Executive",
        "url": "https://apply.workable.com/futureplc/j/12F4A022B8",
        "location": "Bath",
@@ -354,13 +389,6 @@
       {
        "title": "Sales & Retention Assistant, 8 Month FTC",
        "url": "https://apply.workable.com/futureplc/j/F3659841D5",
-       "location": "Cardiff",
-       "employer": "Future plc",
-       "salary": ""
-      },
-      {
-       "title": "Sales & Retention Assistant",
-       "url": "https://apply.workable.com/futureplc/j/A7CDE61B8E",
        "location": "Cardiff",
        "employer": "Future plc",
        "salary": ""
@@ -458,12 +486,40 @@
        "location": "",
        "employer": "Creative Access",
        "salary": ""
+      },
+      {
+       "title": "Digital Marketing Officer",
+       "url": "https://opportunities.creativeaccess.org.uk/job/digital-marketing-officer-49465",
+       "location": "",
+       "employer": "Creative Access",
+       "salary": ""
       }
      ]
     },
     {
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
+      {
+       "title": "Head of Legal and Business Affairs - A5308",
+       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74161,Head_of_Legal_and_Business_Affairs_A5308_Searchlight_Executive.html",
+       "location": "London - Central",
+       "employer": "Searchlight Executive",
+       "salary": ""
+      },
+      {
+       "title": "Platform Editor - FC Mobile",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74191,Platform_Editor_FC_Mobile_Whisper.html",
+       "location": "Kew, London",
+       "employer": "Whisper",
+       "salary": ""
+      },
+      {
+       "title": "Channel Manager & Editor – A5316",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
+       "location": "London - West",
+       "employer": "Searchlight Recruitment",
+       "salary": ""
+      },
       {
        "title": "Social Creative Manager, Brand Creative Studio, EMEA",
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74189,Social_Creative_Manager_Brand_Creative_Studio_EMEA_Netflix.html",
@@ -476,6 +532,20 @@
        "url": "https://www.grapevinejobs.co.uk/mediajobs/74187,Digital_Producer_Little_Dot_Studios.html",
        "location": "London / Hybrid",
        "employer": "Little Dot Studios",
+       "salary": ""
+      },
+      {
+       "title": "Deputy Content Editor",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74175,Deputy_Content_Editor_GB_News.html",
+       "location": "London",
+       "employer": "GB News",
+       "salary": ""
+      },
+      {
+       "title": "Content Marketing Coordinator",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74174,Content_Marketing_Coordinator_Walt_Disney.html",
+       "location": "London",
+       "employer": "Walt Disney",
        "salary": ""
       },
       {
@@ -528,13 +598,6 @@
        "salary": ""
       },
       {
-       "title": "Head of Data and Insight",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74163,Head_of_Data_and_Insight_News_Broadcasting.html",
-       "location": "London",
-       "employer": "News Broadcasting",
-       "salary": ""
-      },
-      {
        "title": "Content Pipeline & Acquisition Executive",
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74127,Content_Pipeline_Acquisition_Executive_Sony_Pictures_Entertainment.html",
        "location": "London / Hybrid",
@@ -547,54 +610,89 @@
        "location": "London",
        "employer": "The Times The Sunday Times",
        "salary": ""
-      },
-      {
-       "title": "Head of Legal and Business Affairs - A5308",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74161,Head_of_Legal_and_Business_Affairs_A5308_Searchlight_Executive.html",
-       "location": "London - Central",
-       "employer": "Searchlight Executive",
-       "salary": ""
-      },
-      {
-       "title": "Channel Manager & Editor – A5316",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
-       "location": "London - West",
-       "employer": "Searchlight Recruitment",
-       "salary": ""
-      },
-      {
-       "title": "AV Producer (Marketing Post-Production)",
-       "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74155,AV_Producer_Marketing_Post_Production_Netflix.html",
-       "location": "London",
-       "employer": "Netflix",
-       "salary": ""
-      },
-      {
-       "title": "Deputy Content Editor",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74175,Deputy_Content_Editor_GB_News.html",
-       "location": "London",
-       "employer": "GB News",
-       "salary": ""
-      },
-      {
-       "title": "Junior Talent Consultant",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74123,Junior_Talent_Consultant_The_Crewing_Company.html",
-       "location": "Holborn, London",
-       "employer": "The Crewing Company",
-       "salary": "£30k+"
-      },
-      {
-       "title": "Content Marketing Coordinator",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74174,Content_Marketing_Coordinator_Walt_Disney.html",
-       "location": "London",
-       "employer": "Walt Disney",
-       "salary": ""
       }
      ]
     },
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Creative Video Editor (Development Team)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-video-editor-development-team-bristol-12.26.0250579",
+       "location": "Bristol",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Head of Local Language Scripted",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-local-language-scripted-london-12.26.0250578",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-editor-london-12.26.0250574",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Production Management Assistant (Comedy & Fiction)",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/production-management-assistant-comedy-fiction-london-12.26.0250572",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video Content Creator",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-content-creator-remote-12.26.0250571",
+       "location": "Remote REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Head of Motion",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-motion-remote-12.26.0250570",
+       "location": "Remote REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/producer-remote-12.26.0250567",
+       "location": "Remote REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Digital Video Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/digital-video-producer-remote-uk-12.26.0250565",
+       "location": "Remote (UK) REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Content Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/content-editor-cardiff-12.26.0250564",
+       "location": "Cardiff",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Social Video Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-video-producer-london-12.26.0250563",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Junior Social Media Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-social-media-editor-london-12.26.0250562",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Podcast Video Producer",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/podcast-video-producer-london-12.26.0250561",
@@ -708,13 +806,6 @@
        "salary": ""
       },
       {
-       "title": "Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/producer-hatfield-12.26.0250531",
-       "location": "Hatfield",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
        "title": "Assistant Producer (Archive)",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/assistant-producer-archive-london-12.26.0250526",
        "location": "London",
@@ -804,68 +895,12 @@
        "location": "Manchester HYBRID",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
-      },
-      {
-       "title": "Project Manager Mid-Level Crew Development Programme for Scripted Production (HETV)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/project-manager-mid-level-crew-development-programme-for-scripted-production-hetv-north-of-england-12.26.0250489",
-       "location": "North of England HYBRID",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Content Specialist",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/content-specialist-london-12.26.0250488",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Post Production Executive",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/post-production-executive-london-12.26.0250487",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Social Creative Manager",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/social-creative-manager-london-12.26.0250486",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Creative Lead",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-lead-salford-12.26.0250483",
-       "location": "Salford",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Politics Producer (video and audio podcasts)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/politics-producer-video-and-audio-podcasts-london-12.26.0250479",
-       "location": "London HYBRID",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Videographer / Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/videographer--editor-london-12.26.0250478",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
       }
      ]
     },
     {
      "name": "Screen Alliance Wales",
      "jobs": [
-      {
-       "title": "Development_London_Dec26",
-       "url": "https://www.screenalliancewales.com/vacancies/development_london_dec26/",
-       "location": "",
-       "employer": "Screen Alliance Wales",
-       "salary": ""
-      },
       {
        "title": "Ap Self Shooting Pool Bbc Studios Drama Productions",
        "url": "https://www.screenalliancewales.com/vacancies/ap-self-shooting-pool-bbc-studios-drama-productions/",
