@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23 14:11 UTC",
+ "generated": "2026-12-24 14:13 UTC",
  "totals": {
-  "roles": 125,
-  "employers": 20,
+  "roles": 123,
+  "employers": 21,
   "sources": 7
  },
  "categories": [
@@ -13,8 +13,8 @@
      "name": "DAZN",
      "jobs": [
       {
-       "title": "CRM Executive",
-       "url": "https://careers.dazn.com/en/postings/99c7a5df-fbb3-4975-9c7e-c7825fb5aae1",
+       "title": "Marketing Manager – Global Boxing (DAZN)",
+       "url": "https://careers.dazn.com/en/postings/10ef78fd-ff55-4c6d-bde4-69a4a31a35f9",
        "location": "UK - London",
        "employer": "DAZN",
        "salary": ""
@@ -41,6 +41,10 @@
        "salary": ""
       }
      ]
+    },
+    {
+     "name": "Disney / Disney+ EMEA",
+     "jobs": []
     }
    ]
   },
@@ -129,6 +133,13 @@
      "name": "ITV",
      "jobs": [
       {
+       "title": "Global Content Operations Executive",
+       "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1641",
+       "location": "London, United Kingdom",
+       "employer": "ITV",
+       "salary": ""
+      },
+      {
        "title": "Head of Publicity: Influencer and Streaming",
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1682",
        "location": "London, United Kingdom",
@@ -169,13 +180,6 @@
      "name": "Netflix UK",
      "jobs": [
       {
-       "title": "Ads Product Marketing Manager (EMEA)",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
-       "location": "London,United Kingdom",
-       "employer": "Netflix UK",
-       "salary": ""
-      },
-      {
        "title": "Social Creative Manager, Brand Creative Studio, EMEA",
        "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
        "location": "London,United Kingdom",
@@ -183,8 +187,8 @@
        "salary": ""
       },
       {
-       "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
+       "title": "Ads Product Marketing Manager (EMEA)",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
@@ -192,6 +196,13 @@
       {
        "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
        "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
+       "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
@@ -338,6 +349,13 @@
      "name": "Future plc",
      "jobs": [
       {
+       "title": "Head of Marketing, Gaming and Tech",
+       "url": "https://apply.workable.com/futureplc/j/6C39730409",
+       "location": "Bath",
+       "employer": "Future plc",
+       "salary": ""
+      },
+      {
        "title": "Art Editor, Horse & Hound",
        "url": "https://apply.workable.com/futureplc/j/4E3EF9B4E4",
        "location": "",
@@ -438,13 +456,6 @@
     {
      "name": "Creative Access",
      "jobs": [
-      {
-       "title": "Talent People Advisor",
-       "url": "https://opportunities.creativeaccess.org.uk/job/talent-people-advisor-48883",
-       "location": "",
-       "employer": "Creative Access",
-       "salary": ""
-      },
       {
        "title": "Tender Opportunity Discover Creative Careers Digital Service",
        "url": "https://opportunities.creativeaccess.org.uk/job/tender-opportunity-discover-creative-careers-digital-service-49223",
@@ -644,6 +655,48 @@
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Video Shooter & Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-shooter-editor-london-12.26.0250641",
+       "location": "London HYBRID",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Video Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/video-producer-london-12.26.0250640",
+       "location": "London HYBRID",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "News Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/news-editor-peterborough-12.26.0250639",
+       "location": "Peterborough",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Senior Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-producer-london-12.26.0250638",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Senior News Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-news-editor-exeter-12.26.0250636",
+       "location": "Exeter",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Senior Editor - Sport",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-editor--sport-london-12.26.0250634",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Videographer/Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/videographer-editor-london-12.26.0250632",
@@ -909,69 +962,6 @@
        "location": "Remote REMOTE",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
-      },
-      {
-       "title": "Digital Video Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/digital-video-producer-remote-uk-12.26.0250565",
-       "location": "Remote (UK) REMOTE",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Content Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/content-editor-cardiff-12.26.0250564",
-       "location": "Cardiff",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Junior Social Media Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-social-media-editor-london-12.26.0250562",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Podcast Video Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/podcast-video-producer-london-12.26.0250561",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "D2C Video Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/d2c-video-editor-remote-12.26.0250560",
-       "location": "Remote",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "D2C Video Editor (Europe)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/d2c-video-editor-europe-remote-12.26.0250559",
-       "location": "Remote REMOTE",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Senior Content Producer / Director (On Shoot)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/senior-content-producer--director-on-shoot-london-12.26.0250558",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "DTC Lead Video Editor (Europe)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/dtc-lead-video-editor-europe-remote-12.26.0250555",
-       "location": "Remote REMOTE",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Content Coordinator (Video Ads)",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/content-coordinator-video-ads-remote-12.26.0250554",
-       "location": "Remote",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
       }
      ]
     },
@@ -1129,7 +1119,6 @@
  ],
  "errors": [
   "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
-  "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
   "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
   "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
   "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
