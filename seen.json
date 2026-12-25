@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 14:13 UTC",
+ "generated": "2026-12-25 14:10 UTC",
  "seen_keys": [
   "https://apply.workable.com/futureplc/j/01D4EDFCEA",
   "https://apply.workable.com/futureplc/j/072F48D9C2",
@@ -612,6 +612,7 @@
   "https://www.amazon.jobs/en-gb/jobs/10623031/senior-international-tv-distribution-manager-amazon-mgm-studios-distribution",
   "https://www.amazon.jobs/en-gb/jobs/10623131/senior-account-executive-education-amazon-business-europe-public-sector-education-amazon-business-europe-public-sector",
   "https://www.amazon.jobs/en-gb/jobs/10631772/senior-account-executive-twitch-panemea-amazon-ads",
+  "https://www.amazon.jobs/en-gb/jobs/10637347/senior-ai-ml-sales-specialist-central-government-public-sector-ai-and-specialist-sales-uk-public-sector",
   "https://www.grapevinejobs.co.uk/executive_mediajobs/73553,Head_of_Sales_C5267_Searchlight_Executive.html",
   "https://www.grapevinejobs.co.uk/executive_mediajobs/73570,Line_Producer_Documentary_series_Fulwell_73_Productions.html",
   "https://www.grapevinejobs.co.uk/executive_mediajobs/73586,Sales_Manager_O5276_Searchlight_Executive.html",
@@ -1837,7 +1838,6 @@
  ],
  "current": {
   "commissioning": {
-   "Disney / Disney+ EMEA": [],
    "DAZN": [
     {
      "title": "Marketing Manager – Global Boxing (DAZN)",
@@ -1893,15 +1893,15 @@
      "salary": ""
     },
     {
-     "title": "Sales Development Representative (SDR), Amazon Shipping (SWA)",
-     "url": "https://www.amazon.jobs/en-gb/jobs/10468568/sales-development-representative-sdr-amazon-shipping-swa",
+     "title": "Policy Communications Lead, UK Stores & Corporate Communications",
+     "url": "https://www.amazon.jobs/en-gb/jobs/10480216/policy-communications-lead-uk-stores-corporate-communications",
      "location": "London",
      "employer": "Amazon MGM Studios (UK)",
      "salary": ""
     },
     {
-     "title": "Policy Communications Lead, UK Stores & Corporate Communications",
-     "url": "https://www.amazon.jobs/en-gb/jobs/10480216/policy-communications-lead-uk-stores-corporate-communications",
+     "title": "Sales Development Representative (SDR), Amazon Shipping (SWA)",
+     "url": "https://www.amazon.jobs/en-gb/jobs/10468568/sales-development-representative-sdr-amazon-shipping-swa",
      "location": "London",
      "employer": "Amazon MGM Studios (UK)",
      "salary": ""
@@ -1926,6 +1926,13 @@
      "location": "London",
      "employer": "Amazon MGM Studios (UK)",
      "salary": ""
+    },
+    {
+     "title": "Senior AI/ML Sales Specialist, Central Government, Public Sector., AI and Specialist Sales - UK Public Sector",
+     "url": "https://www.amazon.jobs/en-gb/jobs/10637347/senior-ai-ml-sales-specialist-central-government-public-sector-ai-and-specialist-sales-uk-public-sector",
+     "location": "London",
+     "employer": "Amazon MGM Studios (UK)",
+     "salary": ""
     }
    ],
    "Framestore": [
@@ -1941,13 +1948,6 @@
   "acquisitions": {
    "Netflix UK": [
     {
-     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
-     "location": "London,United Kingdom",
-     "employer": "Netflix UK",
-     "salary": ""
-    },
-    {
      "title": "Ads Product Marketing Manager (EMEA)",
      "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
      "location": "London,United Kingdom",
@@ -1955,15 +1955,22 @@
      "salary": ""
     },
     {
-     "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
+     "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
      "location": "London,United Kingdom",
      "employer": "Netflix UK",
      "salary": ""
     },
     {
-     "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
+     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+     "location": "London,United Kingdom",
+     "employer": "Netflix UK",
+     "salary": ""
+    },
+    {
+     "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
      "location": "London,United Kingdom",
      "employer": "Netflix UK",
      "salary": ""
@@ -2286,13 +2293,6 @@
      "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74161,Head_of_Legal_and_Business_Affairs_A5308_Searchlight_Executive.html",
      "location": "London - Central",
      "employer": "Searchlight Executive",
-     "salary": ""
-    },
-    {
-     "title": "Platform Editor - FC Mobile",
-     "url": "https://www.grapevinejobs.co.uk/mediajobs/74191,Platform_Editor_FC_Mobile_Whisper.html",
-     "location": "Kew, London",
-     "employer": "Whisper",
      "salary": ""
     },
     {
@@ -2751,6 +2751,7 @@
  },
  "errors": [
   "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
+  "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
   "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
   "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
   "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
