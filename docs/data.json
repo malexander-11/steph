@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25 14:10 UTC",
+ "generated": "2026-12-28 17:04 UTC",
  "totals": {
-  "roles": 123,
+  "roles": 122,
   "employers": 20,
   "sources": 7
  },
@@ -183,20 +183,6 @@
      "name": "Netflix UK",
      "jobs": [
       {
-       "title": "Ads Product Marketing Manager (EMEA)",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
-       "location": "London,United Kingdom",
-       "employer": "Netflix UK",
-       "salary": ""
-      },
-      {
-       "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
-       "location": "London,United Kingdom",
-       "employer": "Netflix UK",
-       "salary": ""
-      },
-      {
        "title": "Social Creative Manager, Brand Creative Studio, EMEA",
        "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
        "location": "London,United Kingdom",
@@ -204,8 +190,22 @@
        "salary": ""
       },
       {
+       "title": "Ads Product Marketing Manager (EMEA)",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
        "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
        "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
+       "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
@@ -595,13 +595,6 @@
        "url": "https://www.grapevinejobs.co.uk/executive_mediajobs/74179,Head_of_Marketing_BBC_Studios.html",
        "location": "London",
        "employer": "BBC Studios",
-       "salary": ""
-      },
-      {
-       "title": "International Video Producer",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74196,International_Video_Producer_City_Football_Club.html",
-       "location": "Manchester",
-       "employer": "City Football Club",
        "salary": ""
       },
       {
