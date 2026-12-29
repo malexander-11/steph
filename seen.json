@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 17:04 UTC",
+ "generated": "2026-12-29 15:18 UTC",
  "seen_keys": [
   "https://apply.workable.com/futureplc/j/01D4EDFCEA",
   "https://apply.workable.com/futureplc/j/072F48D9C2",
@@ -970,6 +970,7 @@
   "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-branded-content-oval-london-09.26.0249138",
   "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-branded-content-oval-london-09.26.0249187",
   "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-forkhill-12.26.0250589",
+  "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-leeds-12.26.0250651",
   "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-london-07.26.0248463",
   "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-london-07.26.0248793",
   "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-london-08.26.0249012",
@@ -1151,6 +1152,7 @@
   "https://www.productionbase.co.uk/film-tv-jobs/features-editor-london-08.26.0249009",
   "https://www.productionbase.co.uk/film-tv-jobs/filmmaker--videographer--editor-london-12.26.0250599",
   "https://www.productionbase.co.uk/film-tv-jobs/filmmaker-editor-nine-elms-london-08.26.0249059",
+  "https://www.productionbase.co.uk/film-tv-jobs/food-producer-leeds-or-manchester-12.26.0250652",
   "https://www.productionbase.co.uk/film-tv-jobs/forward-planning-researcher-london-office-abroad-shoot-08.26.0248924",
   "https://www.productionbase.co.uk/film-tv-jobs/forward-planning-researcher-spanish-speaking-cardiff-07.26.0248740",
   "https://www.productionbase.co.uk/film-tv-jobs/founder-content-creator-shoot-edit-london-10.26.0249755",
@@ -1430,6 +1432,7 @@
   "https://www.productionbase.co.uk/film-tv-jobs/producer-london-11.26.0250298",
   "https://www.productionbase.co.uk/film-tv-jobs/producer-london-11.26.0250342",
   "https://www.productionbase.co.uk/film-tv-jobs/producer-london-12.26.0250609",
+  "https://www.productionbase.co.uk/film-tv-jobs/producer-london-12.26.0250649",
   "https://www.productionbase.co.uk/film-tv-jobs/producer-london-and-on-location-abroad-10.26.0249852",
   "https://www.productionbase.co.uk/film-tv-jobs/producer-london-bristol-salford-edinburgh-cardiff-11.26.0250203",
   "https://www.productionbase.co.uk/film-tv-jobs/producer-manchester-09.26.0249162",
@@ -1449,6 +1452,7 @@
   "https://www.productionbase.co.uk/film-tv-jobs/production-journalist-assistant-content-editor-birmingham-07.26.0248469",
   "https://www.productionbase.co.uk/film-tv-jobs/production-management-assistant-comedy-fiction-london-12.26.0250572",
   "https://www.productionbase.co.uk/film-tv-jobs/production-manager--producer-london-10.26.0249774",
+  "https://www.productionbase.co.uk/film-tv-jobs/programme-editor-london-12.26.0250648",
   "https://www.productionbase.co.uk/film-tv-jobs/project-manager-mid-level-crew-development-programme-for-scripted-production-hetv-north-of-england-12.26.0250489",
   "https://www.productionbase.co.uk/film-tv-jobs/radio-producer-london-09.26.0249184",
   "https://www.productionbase.co.uk/film-tv-jobs/recipe-video-shooter-editor-london-freelance-london-11.26.0250306",
@@ -1948,15 +1952,15 @@
   "acquisitions": {
    "Netflix UK": [
     {
-     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+     "title": "Ads Product Marketing Manager (EMEA)",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
      "location": "London,United Kingdom",
      "employer": "Netflix UK",
      "salary": ""
     },
     {
-     "title": "Ads Product Marketing Manager (EMEA)",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
+     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
      "location": "London,United Kingdom",
      "employer": "Netflix UK",
      "salary": ""
@@ -2233,24 +2237,10 @@
   "aggregators": {
    "Grapevine Jobs (UK media — indies + broadcasters)": [
     {
-     "title": "Junior Assistant Producer - EA Studios",
-     "url": "https://www.grapevinejobs.co.uk/mediajobs/74202,Junior_Assistant_Producer_EA_Studios_Whisper.html",
-     "location": "Kew, London",
-     "employer": "Whisper",
-     "salary": ""
-    },
-    {
      "title": "Producer, ACFC",
      "url": "https://www.grapevinejobs.co.uk/mediajobs/74170,Producer_ACFC_Independent_Media.html",
      "location": "London",
      "employer": "Independent Media",
-     "salary": ""
-    },
-    {
-     "title": "Channel Manager & Editor – A5316",
-     "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
-     "location": "London - West",
-     "employer": "Searchlight Recruitment",
      "salary": ""
     },
     {
@@ -2259,6 +2249,13 @@
      "location": "London / Hybrid Freelance",
      "employer": "BAFTA",
      "salary": "£60k+"
+    },
+    {
+     "title": "Channel Manager & Editor – A5316",
+     "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
+     "location": "London - West",
+     "employer": "Searchlight Recruitment",
+     "salary": ""
     },
     {
      "title": "Head of HR",
@@ -2326,6 +2323,34 @@
    ],
    "Guardian Jobs — Media": [],
    "ProductionBase (film & TV)": [
+    {
+     "title": "Food Producer",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/food-producer-leeds-or-manchester-12.26.0250652",
+     "location": "Leeds or Manchester",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
+    },
+    {
+     "title": "Creative Producer",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-leeds-12.26.0250651",
+     "location": "Leeds",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
+    },
+    {
+     "title": "Producer",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/producer-london-12.26.0250649",
+     "location": "London",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
+    },
+    {
+     "title": "Programme Editor",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/programme-editor-london-12.26.0250648",
+     "location": "London",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
+    },
     {
      "title": "Video Shooter & Editor",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/video-shooter-editor-london-12.26.0250641",
@@ -2446,20 +2471,6 @@
      "salary": ""
     },
     {
-     "title": "Platform Editor",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/platform-editor-london-12.26.0250618",
-     "location": "London",
-     "employer": "ProductionBase (film & TV)",
-     "salary": ""
-    },
-    {
-     "title": "Junior Assistant Producer",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-assistant-producer-london-12.26.0250617",
-     "location": "London",
-     "employer": "ProductionBase (film & TV)",
-     "salary": ""
-    },
-    {
      "title": "Creative Production Coordinator",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-production-coordinator-london-blackfriars-12.26.0250615",
      "location": "London (Blackfriars) HYBRID",
@@ -2484,13 +2495,6 @@
      "title": "Assistant Producer",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/assistant-producer-bristol-12.26.0250610",
      "location": "Bristol",
-     "employer": "ProductionBase (film & TV)",
-     "salary": ""
-    },
-    {
-     "title": "Producer",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/producer-london-12.26.0250609",
-     "location": "London",
      "employer": "ProductionBase (film & TV)",
      "salary": ""
     },
@@ -2572,13 +2576,6 @@
      "salary": ""
     },
     {
-     "title": "Creative Producer",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-forkhill-12.26.0250589",
-     "location": "Forkhill",
-     "employer": "ProductionBase (film & TV)",
-     "salary": ""
-    },
-    {
      "title": "Videographer & Video Editor",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/videographer-video-editor-forkhill-12.26.0250588",
      "location": "Forkhill",
@@ -2623,13 +2620,6 @@
     {
      "title": "Video Content Creator",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/video-content-creator-remote-12.26.0250571",
-     "location": "Remote REMOTE",
-     "employer": "ProductionBase (film & TV)",
-     "salary": ""
-    },
-    {
-     "title": "Head of Motion",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-motion-remote-12.26.0250570",
      "location": "Remote REMOTE",
      "employer": "ProductionBase (film & TV)",
      "salary": ""

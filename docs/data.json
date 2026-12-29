@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28 17:04 UTC",
+ "generated": "2026-12-29 15:18 UTC",
  "totals": {
-  "roles": 122,
+  "roles": 120,
   "employers": 20,
   "sources": 7
  },
@@ -183,15 +183,15 @@
      "name": "Netflix UK",
      "jobs": [
       {
-       "title": "Social Creative Manager, Brand Creative Studio, EMEA",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+       "title": "Ads Product Marketing Manager (EMEA)",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
       },
       {
-       "title": "Ads Product Marketing Manager (EMEA)",
-       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
+       "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
        "location": "London,United Kingdom",
        "employer": "Netflix UK",
        "salary": ""
@@ -549,24 +549,10 @@
      "name": "Grapevine Jobs (UK media — indies + broadcasters)",
      "jobs": [
       {
-       "title": "Junior Assistant Producer - EA Studios",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74202,Junior_Assistant_Producer_EA_Studios_Whisper.html",
-       "location": "Kew, London",
-       "employer": "Whisper",
-       "salary": ""
-      },
-      {
        "title": "Producer, ACFC",
        "url": "https://www.grapevinejobs.co.uk/mediajobs/74170,Producer_ACFC_Independent_Media.html",
        "location": "London",
        "employer": "Independent Media",
-       "salary": ""
-      },
-      {
-       "title": "Channel Manager & Editor – A5316",
-       "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
-       "location": "London - West",
-       "employer": "Searchlight Recruitment",
        "salary": ""
       },
       {
@@ -575,6 +561,13 @@
        "location": "London / Hybrid Freelance",
        "employer": "BAFTA",
        "salary": "£60k+"
+      },
+      {
+       "title": "Channel Manager & Editor – A5316",
+       "url": "https://www.grapevinejobs.co.uk/mediajobs/74157,Channel_Manager_Editor_A5316_Searchlight_Recruitment.html",
+       "location": "London - West",
+       "employer": "Searchlight Recruitment",
+       "salary": ""
       },
       {
        "title": "Head of HR",
@@ -644,6 +637,34 @@
     {
      "name": "ProductionBase (film & TV)",
      "jobs": [
+      {
+       "title": "Food Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/food-producer-leeds-or-manchester-12.26.0250652",
+       "location": "Leeds or Manchester",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Creative Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-leeds-12.26.0250651",
+       "location": "Leeds",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Producer",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/producer-london-12.26.0250649",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
+       "title": "Programme Editor",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/programme-editor-london-12.26.0250648",
+       "location": "London",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
       {
        "title": "Video Shooter & Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/video-shooter-editor-london-12.26.0250641",
@@ -764,20 +785,6 @@
        "salary": ""
       },
       {
-       "title": "Platform Editor",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/platform-editor-london-12.26.0250618",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Junior Assistant Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-assistant-producer-london-12.26.0250617",
-       "location": "London",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
        "title": "Creative Production Coordinator",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-production-coordinator-london-blackfriars-12.26.0250615",
        "location": "London (Blackfriars) HYBRID",
@@ -802,13 +809,6 @@
        "title": "Assistant Producer",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/assistant-producer-bristol-12.26.0250610",
        "location": "Bristol",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/producer-london-12.26.0250609",
-       "location": "London",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
       },
@@ -890,13 +890,6 @@
        "salary": ""
       },
       {
-       "title": "Creative Producer",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/creative-producer-forkhill-12.26.0250589",
-       "location": "Forkhill",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
        "title": "Videographer & Video Editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/videographer-video-editor-forkhill-12.26.0250588",
        "location": "Forkhill",
@@ -941,13 +934,6 @@
       {
        "title": "Video Content Creator",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/video-content-creator-remote-12.26.0250571",
-       "location": "Remote REMOTE",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
-      },
-      {
-       "title": "Head of Motion",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-motion-remote-12.26.0250570",
        "location": "Remote REMOTE",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
