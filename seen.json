@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 15:18 UTC",
+ "generated": "2026-12-30 14:38 UTC",
  "seen_keys": [
   "https://apply.workable.com/futureplc/j/01D4EDFCEA",
   "https://apply.workable.com/futureplc/j/072F48D9C2",
@@ -1346,6 +1346,7 @@
   "https://www.productionbase.co.uk/film-tv-jobs/news-producer-london-11.26.0250260",
   "https://www.productionbase.co.uk/film-tv-jobs/news-producer-part-time-london-08.26.0248987",
   "https://www.productionbase.co.uk/film-tv-jobs/news-video-producer-london-12.26.0250620",
+  "https://www.productionbase.co.uk/film-tv-jobs/news-videographer-video-editor-london-12.26.0250653",
   "https://www.productionbase.co.uk/film-tv-jobs/newsletter-editor-london-09.26.0249206",
   "https://www.productionbase.co.uk/film-tv-jobs/newsletter-editor-london-09.26.0249500",
   "https://www.productionbase.co.uk/film-tv-jobs/offline-editor-london-12.26.0250467",
@@ -1844,13 +1845,6 @@
   "commissioning": {
    "DAZN": [
     {
-     "title": "Marketing Manager – Global Boxing (DAZN)",
-     "url": "https://careers.dazn.com/en/postings/10ef78fd-ff55-4c6d-bde4-69a4a31a35f9",
-     "location": "UK - London",
-     "employer": "DAZN",
-     "salary": ""
-    },
-    {
      "title": "Head of Live Operations",
      "url": "https://careers.dazn.com/en/postings/93294de8-7826-430e-99a2-e9c1e239c5d1",
      "location": "UK - Leeds",
@@ -1950,36 +1944,6 @@
    ]
   },
   "acquisitions": {
-   "Netflix UK": [
-    {
-     "title": "Ads Product Marketing Manager (EMEA)",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
-     "location": "London,United Kingdom",
-     "employer": "Netflix UK",
-     "salary": ""
-    },
-    {
-     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
-     "location": "London,United Kingdom",
-     "employer": "Netflix UK",
-     "salary": ""
-    },
-    {
-     "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
-     "location": "London,United Kingdom",
-     "employer": "Netflix UK",
-     "salary": ""
-    },
-    {
-     "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
-     "location": "London,United Kingdom",
-     "employer": "Netflix UK",
-     "salary": ""
-    }
-   ],
    "Prime Video (Amazon)": [
     {
      "title": "Senior International TV Distribution Manager, Amazon MGM Studios Distribution",
@@ -2324,6 +2288,13 @@
    "Guardian Jobs — Media": [],
    "ProductionBase (film & TV)": [
     {
+     "title": "News videographer/video-editor",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/news-videographer-video-editor-london-12.26.0250653",
+     "location": "London",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
+    },
+    {
      "title": "Food Producer",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/food-producer-leeds-or-manchester-12.26.0250652",
      "location": "Leeds or Manchester",
@@ -2499,13 +2470,6 @@
      "salary": ""
     },
     {
-     "title": "Development Assistant Producer",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/development-assistant-producer-london-12.26.0250607",
-     "location": "London",
-     "employer": "ProductionBase (film & TV)",
-     "salary": ""
-    },
-    {
      "title": "Freelance Creative Strategist (short-form video ideas and scripts)",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/freelance-creative-strategist-short-form-video-ideas-and-scripts-london-12.26.0250605",
      "location": "London HYBRID",
@@ -2623,6 +2587,13 @@
      "location": "Remote REMOTE",
      "employer": "ProductionBase (film & TV)",
      "salary": ""
+    },
+    {
+     "title": "Head of Motion",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-motion-remote-12.26.0250570",
+     "location": "Remote REMOTE",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
     }
    ],
    "Creative Access": [
@@ -2737,6 +2708,7 @@
   "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
   "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
   "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
+  "Netflix UK: HTTPError: 429 Client Error: TOO MANY REQUESTS for url: https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&query=&location=London&start=0&num=100",
   "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
  ]
 }
