@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 14:38 UTC",
+ "generated": "2026-12-31 14:48 UTC",
  "seen_keys": [
   "https://apply.workable.com/futureplc/j/01D4EDFCEA",
   "https://apply.workable.com/futureplc/j/072F48D9C2",
@@ -873,6 +873,7 @@
   "https://www.productionbase.co.uk/film-tv-jobs/casting-researcher-bristol-or-remote-08.26.0248877",
   "https://www.productionbase.co.uk/film-tv-jobs/casting-researcher-london-10.26.0249600",
   "https://www.productionbase.co.uk/film-tv-jobs/chief-sub-editor-london-09.26.0249213",
+  "https://www.productionbase.co.uk/film-tv-jobs/clip-researcher-fully-remote-12.26.0250654",
   "https://www.productionbase.co.uk/film-tv-jobs/co-head-of-department-beaconsfield-11.26.0250365",
   "https://www.productionbase.co.uk/film-tv-jobs/commercial-social-producer-london-09.26.0249143",
   "https://www.productionbase.co.uk/film-tv-jobs/commercial-video-editor-oval-london-09.26.0249341",
@@ -1839,10 +1840,13 @@
   "https://www.screenalliancewales.com/vacancies/ap-self-shooting-pool-bbc-studios-drama-productions/",
   "https://www.screenalliancewales.com/vacancies/assistant-producer/",
   "https://www.screenalliancewales.com/vacancies/content-editor/",
-  "https://www.screenalliancewales.com/vacancies/development_london_dec26/"
+  "https://www.screenalliancewales.com/vacancies/development_london_dec26/",
+  "https://www.screenalliancewales.com/vacancies/producer-cynhyrchydd/"
  ],
  "current": {
   "commissioning": {
+   "Disney / Disney+ EMEA": [],
+   "Warner Bros. Discovery": [],
    "DAZN": [
     {
      "title": "Head of Live Operations",
@@ -1944,6 +1948,36 @@
    ]
   },
   "acquisitions": {
+   "Netflix UK": [
+    {
+     "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
+     "location": "London,United Kingdom",
+     "employer": "Netflix UK",
+     "salary": ""
+    },
+    {
+     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+     "location": "London,United Kingdom",
+     "employer": "Netflix UK",
+     "salary": ""
+    },
+    {
+     "title": "Ads Product Marketing Manager (EMEA)",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
+     "location": "London,United Kingdom",
+     "employer": "Netflix UK",
+     "salary": ""
+    },
+    {
+     "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
+     "location": "London,United Kingdom",
+     "employer": "Netflix UK",
+     "salary": ""
+    }
+   ],
    "Prime Video (Amazon)": [
     {
      "title": "Senior International TV Distribution Manager, Amazon MGM Studios Distribution",
@@ -2288,6 +2322,13 @@
    "Guardian Jobs — Media": [],
    "ProductionBase (film & TV)": [
     {
+     "title": "Clip Researcher",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/clip-researcher-fully-remote-12.26.0250654",
+     "location": "Fully Remote REMOTE",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
+    },
+    {
      "title": "News videographer/video-editor",
      "url": "https://www.productionbase.co.uk/film-tv-jobs/news-videographer-video-editor-london-12.26.0250653",
      "location": "London",
@@ -2587,13 +2628,6 @@
      "location": "Remote REMOTE",
      "employer": "ProductionBase (film & TV)",
      "salary": ""
-    },
-    {
-     "title": "Head of Motion",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-motion-remote-12.26.0250570",
-     "location": "Remote REMOTE",
-     "employer": "ProductionBase (film & TV)",
-     "salary": ""
     }
    ],
    "Creative Access": [
@@ -2684,6 +2718,13 @@
    ],
    "Screen Alliance Wales": [
     {
+     "title": "Producer Cynhyrchydd",
+     "url": "https://www.screenalliancewales.com/vacancies/producer-cynhyrchydd/",
+     "location": "",
+     "employer": "Screen Alliance Wales",
+     "salary": ""
+    },
+    {
      "title": "Content Editor",
      "url": "https://www.screenalliancewales.com/vacancies/content-editor/",
      "location": "",
@@ -2705,10 +2746,7 @@
  },
  "errors": [
   "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
-  "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
-  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
   "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
-  "Netflix UK: HTTPError: 429 Client Error: TOO MANY REQUESTS for url: https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&query=&location=London&start=0&num=100",
   "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
  ]
 }

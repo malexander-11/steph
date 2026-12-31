@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30 14:38 UTC",
+ "generated": "2026-12-31 14:48 UTC",
  "totals": {
-  "roles": 116,
-  "employers": 19,
+  "roles": 121,
+  "employers": 22,
   "sources": 7
  },
  "categories": [
@@ -34,6 +34,14 @@
        "salary": ""
       }
      ]
+    },
+    {
+     "name": "Disney / Disney+ EMEA",
+     "jobs": []
+    },
+    {
+     "name": "Warner Bros. Discovery",
+     "jobs": []
     }
    ]
   },
@@ -168,6 +176,39 @@
        "url": "https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1709",
        "location": "London, United Kingdom",
        "employer": "ITV",
+       "salary": ""
+      }
+     ]
+    },
+    {
+     "name": "Netflix UK",
+     "jobs": [
+      {
+       "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
+       "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
+       "title": "Ads Product Marketing Manager (EMEA)",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319774677",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
+       "salary": ""
+      },
+      {
+       "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
+       "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
+       "location": "London,United Kingdom",
+       "employer": "Netflix UK",
        "salary": ""
       }
      ]
@@ -598,6 +639,13 @@
      "name": "ProductionBase (film & TV)",
      "jobs": [
       {
+       "title": "Clip Researcher",
+       "url": "https://www.productionbase.co.uk/film-tv-jobs/clip-researcher-fully-remote-12.26.0250654",
+       "location": "Fully Remote REMOTE",
+       "employer": "ProductionBase (film & TV)",
+       "salary": ""
+      },
+      {
        "title": "News videographer/video-editor",
        "url": "https://www.productionbase.co.uk/film-tv-jobs/news-videographer-video-editor-london-12.26.0250653",
        "location": "London",
@@ -897,19 +945,19 @@
        "location": "Remote REMOTE",
        "employer": "ProductionBase (film & TV)",
        "salary": ""
-      },
-      {
-       "title": "Head of Motion",
-       "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-motion-remote-12.26.0250570",
-       "location": "Remote REMOTE",
-       "employer": "ProductionBase (film & TV)",
-       "salary": ""
       }
      ]
     },
     {
      "name": "Screen Alliance Wales",
      "jobs": [
+      {
+       "title": "Producer Cynhyrchydd",
+       "url": "https://www.screenalliancewales.com/vacancies/producer-cynhyrchydd/",
+       "location": "",
+       "employer": "Screen Alliance Wales",
+       "salary": ""
+      },
       {
        "title": "Content Editor",
        "url": "https://www.screenalliancewales.com/vacancies/content-editor/",
@@ -1061,10 +1109,7 @@
  ],
  "errors": [
   "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
-  "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
-  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
   "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
-  "Netflix UK: HTTPError: 429 Client Error: TOO MANY REQUESTS for url: https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&query=&location=London&start=0&num=100",
   "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
  ]
 }
