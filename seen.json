@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 14:48 UTC",
+ "generated": "2027-01-01 15:14 UTC",
  "seen_keys": [
   "https://apply.workable.com/futureplc/j/01D4EDFCEA",
   "https://apply.workable.com/futureplc/j/072F48D9C2",
@@ -1845,8 +1845,7 @@
  ],
  "current": {
   "commissioning": {
-   "Disney / Disney+ EMEA": [],
-   "Warner Bros. Discovery": [],
+   "Sky": [],
    "DAZN": [
     {
      "title": "Head of Live Operations",
@@ -1895,15 +1894,15 @@
      "salary": ""
     },
     {
-     "title": "Policy Communications Lead, UK Stores & Corporate Communications",
-     "url": "https://www.amazon.jobs/en-gb/jobs/10480216/policy-communications-lead-uk-stores-corporate-communications",
+     "title": "Sales Development Representative (SDR), Amazon Shipping (SWA)",
+     "url": "https://www.amazon.jobs/en-gb/jobs/10468568/sales-development-representative-sdr-amazon-shipping-swa",
      "location": "London",
      "employer": "Amazon MGM Studios (UK)",
      "salary": ""
     },
     {
-     "title": "Sales Development Representative (SDR), Amazon Shipping (SWA)",
-     "url": "https://www.amazon.jobs/en-gb/jobs/10468568/sales-development-representative-sdr-amazon-shipping-swa",
+     "title": "Policy Communications Lead, UK Stores & Corporate Communications",
+     "url": "https://www.amazon.jobs/en-gb/jobs/10480216/policy-communications-lead-uk-stores-corporate-communications",
      "location": "London",
      "employer": "Amazon MGM Studios (UK)",
      "salary": ""
@@ -1950,15 +1949,8 @@
   "acquisitions": {
    "Netflix UK": [
     {
-     "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
-     "location": "London,United Kingdom",
-     "employer": "Netflix UK",
-     "salary": ""
-    },
-    {
-     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
+     "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
      "location": "London,United Kingdom",
      "employer": "Netflix UK",
      "salary": ""
@@ -1971,8 +1963,15 @@
      "salary": ""
     },
     {
-     "title": "Sales Solutions Specialist (EMEA & UK - Emerging Business)",
-     "url": "https://explore.jobs.netflix.net/careers/job/790319339401",
+     "title": "Counsel, Business & Legal Affairs - UK Scripted Series",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319453246",
+     "location": "London,United Kingdom",
+     "employer": "Netflix UK",
+     "salary": ""
+    },
+    {
+     "title": "Social Creative Manager, Brand Creative Studio, EMEA",
+     "url": "https://explore.jobs.netflix.net/careers/job/790319888467",
      "location": "London,United Kingdom",
      "employer": "Netflix UK",
      "salary": ""
@@ -2616,16 +2615,23 @@
      "salary": ""
     },
     {
-     "title": "Head of Local Language Scripted",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/head-of-local-language-scripted-london-12.26.0250578",
+     "title": "Content Editor",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/content-editor-cardiff-12.26.0250564",
+     "location": "Cardiff",
+     "employer": "ProductionBase (film & TV)",
+     "salary": ""
+    },
+    {
+     "title": "Junior Social Media Editor",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/junior-social-media-editor-london-12.26.0250562",
      "location": "London",
      "employer": "ProductionBase (film & TV)",
      "salary": ""
     },
     {
-     "title": "Video Content Creator",
-     "url": "https://www.productionbase.co.uk/film-tv-jobs/video-content-creator-remote-12.26.0250571",
-     "location": "Remote REMOTE",
+     "title": "Podcast Video Producer",
+     "url": "https://www.productionbase.co.uk/film-tv-jobs/podcast-video-producer-london-12.26.0250561",
+     "location": "London",
      "employer": "ProductionBase (film & TV)",
      "salary": ""
     }
@@ -2745,7 +2751,8 @@
   }
  },
  "errors": [
-  "Sky: HTTPError: 429 Client Error: Too Many Requests for url: https://sky.wd3.myworkdayjobs.com/wday/cxs/sky/sky_careers/jobs",
+  "Disney / Disney+ EMEA: HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
+  "Warner Bros. Discovery: HTTPError: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
   "Banijay UK (Endemol Shine): HTTPError: 429 Client Error: Too Many Requests for url: https://endemolshine.wd3.myworkdayjobs.com/wday/cxs/endemolshine/EndemolShine_UK_Jobs/jobs",
   "Sony Pictures Television: HTTPError: 429 Client Error: Too Many Requests for url: https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs"
  ]
